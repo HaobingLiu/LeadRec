@@ -1,0 +1,31 @@
+dataset_args:
+  root_path: "data/dataset"
+  api_path: "data/APIs.csv"
+  mashup_path: "data/Mashups.csv"
+  embedding_path: "data/embeddings"
+  sbert_model_name: "all-mpnet-base-v2"
+  isDirected: True
+  minApiNum: 0
+  jaccard_threshold: 0.01
+  cosine_threshold: 0.5
+  train_size: 0.6
+  val_size: 0.2
+  test_size: 0.2
+  random_state: 42
+model_args:
+  model_name: 'myTransformer' # myTransformer myGCN
+  dropout_rate: 0.1
+  hidden_dim: 128
+
+run_args:
+  device: 'cpu'
+  lr: 0.001
+  lambda_: 0.001
+  num_epochs: 9000
+  K: 5
+  check_step: 50
+  do_train: True
+  do_validate: True
+  do_test: True
+  save_path: "tensorboard/0_0.05_0.6/"
+  loss_weight_strategy: "uncertainty"
