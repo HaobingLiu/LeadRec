@@ -1,6 +1,6 @@
 # Title: LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation
 
-Our paper has been accepted by AAAI 2026! This repository contains the implementation of LeadRec. It uses LLM embeddings and vector quantization to represent mashups and APIs, models substitutable and complementary relationships with contrastive hypergraph learning, and refines API representations through diffusion.
+Our paper has been accepted by AAAI 2027! This repository contains the implementation of LeadRec. It uses LLM embeddings and vector quantization to represent mashups and APIs, models substitutable and complementary relationships with contrastive hypergraph learning, and refines API representations through diffusion.
 
 # Code
 
